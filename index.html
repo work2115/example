@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>우정인재개발원 | 국민과 함께하는 우정인재 양성 포털</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 상단 유틸리티 바 -->
+  <div class="top-utility">
+    <div class="container utility-inner">
+      <span class="gov-badge">대한민국 과학기술정보통신부 우정사업본부 소속기관</span>
+      <div class="utility-controls">
+        <button type="button" id="font-decrease" aria-label="글자 작게">가-</button>
+        <button type="button" id="font-reset" aria-label="글자 기본 크기">기본</button>
+        <button type="button" id="font-increase" aria-label="글자 크게">가+</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 헤더 및 내비게이션 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="우정인재개발원 홈">
+        <span class="brand-mark" aria-hidden="true">POST</span>
+        <span class="brand-text">
+          <strong>우정인재개발원</strong>
+          <small>Korea Post HRD Institute</small>
+        </span>
+      </a>
+
+      <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="main-nav">
+        메뉴
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="주요 메뉴">
+        <a href="#about">기관소개</a>
+        <a href="#duties">주요업무</a>
+        <a href="#programs">교육과정</a>
+        <a href="#facilities">시설안내</a>
+        <a href="#communication">국민소통</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 히어로 섹션 -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-eyebrow">국민에게 신뢰받는 우정서비스의 중심</p>
+          <h1>미래 우정인재를 키우는<br /><span>우정인재개발원</span>입니다</h1>
+          <p class="hero-desc">
+            우정인재개발원은 전국 우체국의 우편·물류·금융·보험 서비스를 책임지는
+            우정공무원과 전문인력을 양성하고, 디지털 혁신과 국민 소통을 선도하는
+            우정사업본부 대표 교육훈련 기관입니다.
+          </p>
+          <div class="hero-actions">
+            <a href="#duties" class="btn btn-primary">주요 업무 살펴보기</a>
+            <a href="#programs" class="btn btn-outline">교육과정 안내</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-photo-wrap">
+            <img src="building.jpg" alt="우정인재개발원 전경" class="hero-photo" />
+            <span class="hero-photo-caption">우정인재개발원 캠퍼스 전경</span>
+          </div>
+          <div class="hero-card" aria-label="기관 핵심 지표">
+            <h2>한눈에 보는 우정인재개발원</h2>
+            <div class="stats-grid">
+              <div class="stat-item">
+                <span class="stat-value">우편·물류</span>
+                <span class="stat-label">전국 배송·집배 전문인력 양성</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">금융·보험</span>
+                <span class="stat-label">서민금융·자산관리 전문가 육성</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">AI·디지털</span>
+                <span class="stat-label">스마트 우체국 전환 역량 강화</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">국민소통</span>
+                <span class="stat-label">캠퍼스 개방 및 진로·견학 지원</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 기관소개 -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">기관소개</span>
+          <h2>국민의 일상을 잇는 우정서비스, 그 시작은 인재입니다</h2>
+          <p>
+            변화하는 물류·금융 환경 속에서 국민에게 더 안전하고 편리한 우정서비스를 제공하기 위해
+            체계적인 교육과 실무 중심 훈련을 운영합니다.
+          </p>
+        </div>
+
+        <div class="vision-grid">
+          <article class="vision-card">
+            <h3>미션</h3>
+            <p>국민의 신뢰를 바탕으로 미래 우정사업을 선도할 창의적·실무형 우정인재 양성</p>
+          </article>
+          <article class="vision-card">
+            <h3>비전</h3>
+            <p>디지털 전환과 현장 중심 교육으로 대한민국 공공인재 개발의 표준을 제시하는 기관</p>
+          </article>
+          <article class="vision-card">
+            <h3>핵심가치</h3>
+            <p>국민중심 · 현장전문성 · 디지털혁신 · 안전과 청렴</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 주요 업무 -->
+    <section id="duties" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">주요업무</span>
+          <h2>우정인재개발원이 하는 일</h2>
+          <p>국민이 체감하는 우체국 서비스의 품질을 높이기 위한 6대 핵심 업무를 소개합니다.</p>
+        </div>
+
+        <div class="duties-grid">
+          <article class="duty-card">
+            <div class="duty-icon" aria-hidden="true">01</div>
+            <h3>우정공무원 기본·직무 교육</h3>
+            <p>신규 임용 우정공무원의 공직가치 확립부터 계급별·직무별 전문 역량까지 단계별 맞춤형 교육을 제공합니다.</p>
+            <ul>
+              <li>신임자 공직입문 및 우정행정 기초</li>
+              <li>민원응대 및 CS(고객만족) 역량 강화</li>
+              <li>관리자 리더십 및 조직관리 과정</li>
+            </ul>
+          </article>
+
+          <article class="duty-card">
+            <div class="duty-icon" aria-hidden="true">02</div>
+            <h3>우편·물류 및 집배 안전 교육</h3>
+            <p>신속하고 정확한 우편·택배 서비스와 집배원의 현장 안전을 위한 실무·안전 교육을 운영합니다.</p>
+            <ul>
+              <li>집배 안전운전 및 이륜차·차량 사고예방</li>
+              <li>스마트 물류센터 운영 및 자동화 설비 이해</li>
+              <li>계절별·현장별 안전보건 및 응급대처</li>
+            </ul>
+          </article>
+
+          <article class="duty-card">
+            <div class="duty-icon" aria-hidden="true">03</div>
+            <h3>우체국 금융·보험 전문가 양성</h3>
+            <p>국민의 소중한 자산을 지키는 우체국 예금·보험 직원의 금융 전문성과 소비자 보호 역량을 높입니다.</p>
+            <ul>
+              <li>우체국 예금·보험 상품 및 재무설계 실무</li>
+              <li>보이스피싱 예방 및 금융소비자 보호 교육</li>
+              <li>자금세탁방지(AML) 및 내부통제 강화</li>
+            </ul>
+          </article>
+
+          <article class="duty-card">
+            <div class="duty-icon" aria-hidden="true">04</div>
+            <h3>디지털·AI 우정 혁신 교육</h3>
+            <p>인공지능, 데이터 분석, 디지털 창구 등 미래 우체국 환경에 대응하는 디지털 리터러시 교육을 추진합니다.</p>
+            <ul>
+              <li>생성형 AI 활용 행정업무 효율화</li>
+              <li>우정 빅데이터 기반 서비스 개선</li>
+              <li>정보보안 및 개인정보 보호 실무</li>
+            </ul>
+          </article>
+
+          <article class="duty-card">
+            <div class="duty-icon" aria-hidden="true">05</div>
+            <h3>국제우정 협력 및 위탁교육</h3>
+            <p>만국우편연합(UPU) 등 국제기구와 협력하여 글로벌 우정 네트워크를 강화하고 해외 연수를 지원합니다.</p>
+            <ul>
+              <li>개발도상국 우정관계자 초청 연수</li>
+              <li>글로벌 물류·전자상거래 트렌드 공유</li>
+              <li>유관기관 맞춤형 위탁 교육 운영</li>
+            </ul>
+          </article>
+
+          <article class="duty-card">
+            <div class="duty-icon" aria-hidden="true">06</div>
+            <h3>국민 소통 및 지역사회 개방</h3>
+            <p>국민에게 열린 교육기관으로서 우정문화 체험, 진로탐색, 지역사회 상생 프로그램을 운영합니다.</p>
+            <ul>
+              <li>청소년 우정직업 진로체험 및 견학</li>
+              <li>지역주민 대상 체육·문화시설 개방</li>
+              <li>우정역사 및 공공서비스 홍보</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 교육과정 안내 (필터링) -->
+    <section id="programs" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">교육과정</span>
+          <h2>분야별 대표 교육과정</h2>
+          <p>관심 있는 분야를 선택하여 우정인재개발원의 주요 교육 프로그램을 확인해 보세요.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="교육과정 분야 필터">
+          <button type="button" class="filter-btn active" data-filter="all">전체</button>
+          <button type="button" class="filter-btn" data-filter="postal">우편·물류</button>
+          <button type="button" class="filter-btn" data-filter="finance">금융·보험</button>
+          <button type="button" class="filter-btn" data-filter="digital">디지털·AI</button>
+          <button type="button" class="filter-btn" data-filter="leadership">공직·리더십</button>
+        </div>
+
+        <div class="program-grid" id="program-grid">
+          <article class="program-card" data-category="leadership">
+            <span class="program-badge">공직·리더십</span>
+            <h3>신규 우정공무원 기본교육</h3>
+            <p>우정사업본부 신규 임용자가 공직자의 사명감과 우정업무 전반을 체계적으로 익히는 입문 과정입니다.</p>
+            <div class="program-meta">대상: 신규 임용자 | 형태: 집합·실습</div>
+          </article>
+
+          <article class="program-card" data-category="postal">
+            <span class="program-badge">우편·물류</span>
+            <h3>집배 안전운전 및 현장실무</h3>
+            <p>도로교통 안전수칙, 방어운전, 기상악화 대응 등 집배원의 안전사고 예방을 최우선으로 하는 실전 과정입니다.</p>
+            <div class="program-meta">대상: 집배원 및 물류담당자 | 형태: 현장실습</div>
+          </article>
+
+          <article class="program-card" data-category="finance">
+            <span class="program-badge">금융·보험</span>
+            <h3>금융소비자 보호 및 사기예방</h3>
+            <p>고령층·취약계층 고객을 보이스피싱과 불법 사금융으로부터 보호하기 위한 창구 대응 실무 과정입니다.</p>
+            <div class="program-meta">대상: 우체국 금융창구 직원 | 형태: 사례토론</div>
+          </article>
+
+          <article class="program-card" data-category="digital">
+            <span class="program-badge">디지털·AI</span>
+            <h3>AI 기반 우정행정 혁신</h3>
+            <p>생성형 AI와 데이터 도구를 활용해 민원 안내, 문서 작성, 업무 자동화를 실습하는 미래역량 과정입니다.</p>
+            <div class="program-meta">대상: 전 직원 | 형태: 컴퓨터 실습</div>
+          </article>
+
+          <article class="program-card" data-category="postal">
+            <span class="program-badge">우편·물류</span>
+            <h3>스마트 물류센터 운영관리</h3>
+            <p>자동분류기, 물류 데이터 모니터링 등 현대화된 우편집중국 운영 역량을 기르는 심화 과정입니다.</p>
+            <div class="program-meta">대상: 물류 관리자 | 형태: 집합·견학</div>
+          </article>
+
+          <article class="program-card" data-category="finance">
+            <span class="program-badge">금융·보험</span>
+            <h3>우체국 보험 자산관리 심화</h3>
+            <p>국민의 생애주기에 맞춘 합리적인 우체국 보험 설계와 건전한 자산운용 이해를 돕는 과정입니다.</p>
+            <div class="program-meta">대상: 보험담당 직원 | 형태: 집합·사례</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 시설 및 오시는 길 -->
+    <section id="facilities" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">시설안내</span>
+          <h2>쾌적한 교육환경과 열린 캠퍼스</h2>
+          <p>이론 학습부터 현장 시뮬레이션까지 가능한 첨단 교육 인프라를 갖추고 있습니다.</p>
+        </div>
+
+        <div class="facility-grid">
+          <div class="facility-card">
+            <h3>강의동 및 대강당</h3>
+            <p>대규모 특강과 분임 토의가 가능한 다목적 강의실, 스마트 전자교탁 및 화상교육 시스템을 갖추고 있습니다.</p>
+          </div>
+          <div class="facility-card">
+            <h3>우정·금융 실습관</h3>
+            <p>실제 우체국 창구와 물류 환경을 재현한 시뮬레이션 공간에서 현장감 있는 실무 훈련을 진행합니다.</p>
+          </div>
+          <div class="facility-card">
+            <h3>생활관 및 복지시설</h3>
+            <p>전국에서 모이는 교육생들이 편안하게 머물 수 있는 생활관, 식당, 도서관, 체육시설을 운영합니다.</p>
+          </div>
+        </div>
+
+        <div class="location-box">
+          <div>
+            <h3>오시는 길</h3>
+            <p><strong>주소:</strong> 충청남도 천안시 동남구 유량로 112 (우정인재개발원)</p>
+            <p><strong>대표전화:</strong> 041-560-0114 | <strong>운영시간:</strong> 평일 09:00 ~ 18:00</p>
+          </div>
+          <a href="#communication" class="btn btn-outline-dark">견학·방문 문의하기</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 국민소통 (공지사항 & FAQ) -->
+    <section id="communication" class="section section-alt">
+      <div class="container comm-grid">
+        <div class="notice-panel">
+          <div class="panel-head">
+            <h3>주요 안내 및 소식</h3>
+            <span class="panel-sub">클릭하면 상세 내용을 볼 수 있습니다</span>
+          </div>
+          <ul class="notice-list" id="notice-list">
+            <li>
+              <button type="button" class="notice-btn" data-title="2026년 국민 대상 우정문화 견학 프로그램 안내" data-date="2026.11.20" data-body="우정인재개발원은 지역사회와 국민을 위해 우정역사 및 진로체험 견학 프로그램을 운영하고 있습니다. 단체 견학은 방문 희망일 2주 전까지 대표전화 또는 홈페이지를 통해 사전 신청하실 수 있습니다.">
+                <span class="notice-title">2026년 국민 대상 우정문화 견학 프로그램 안내</span>
+                <span class="notice-date">2026.11.20</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="notice-btn" data-title="AI·디지털 우정혁신 교육과정 확대 운영" data-date="2026.11.05" data-body="디지털 전환에 발맞춰 전국 우체국 직원을 대상으로 생성형 AI 활용 행정, 데이터 기반 민원 응대, 정보보안 실무 과정을 대폭 확대 운영합니다.">
+                <span class="notice-title">AI·디지털 우정혁신 교육과정 확대 운영</span>
+                <span class="notice-date">2026.11.05</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="notice-btn" data-title="동절기 집배원 안전운전 특별교육 실시" data-date="2026.10.28" data-body="겨울철 빙판길 및 기상 악화에 대비하여 전국 집배 인력을 대상으로 방어운전 및 안전보건 특별교육을 집중 실시합니다.">
+                <span class="notice-title">동절기 집배원 안전운전 특별교육 실시</span>
+                <span class="notice-date">2026.10.28</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+
+        <div class="faq-panel">
+          <div class="panel-head">
+            <h3>자주 묻는 질문 (FAQ)</h3>
+            <span class="panel-sub">국민 여러분이 자주 문의하시는 내용입니다</span>
+          </div>
+          <div class="faq-list" id="faq-list">
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">
+                일반 국민도 우정인재개발원을 방문하거나 견학할 수 있나요?
+              </button>
+              <div class="faq-answer" hidden>
+                네, 가능합니다. 학교·기관 단체의 진로체험 및 우정문화 견학 프로그램을 사전 예약을 통해 운영하고 있으며, 일부 체육·편의시설도 지역사회에 개방하고 있습니다.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">
+                우정직 공무원 채용 시험 정보도 여기서 안내하나요?
+              </button>
+              <div class="faq-answer" hidden>
+                우정인재개발원은 임용 후 교육훈련을 담당하는 기관입니다. 채용 공고 및 원서 접수는 우정사업본부 및 각 지방우정청 채용 안내 페이지를 통해 확인하실 수 있습니다.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">
+                유관기관이나 외부 단체의 위탁교육도 가능한가요?
+              </button>
+              <div class="faq-answer" hidden>
+                물류, 공공서비스, 금융소비자 보호 등 우정인재개발원의 전문 분야와 연계된 외부 위탁교육 및 시설 대관 협의를 지원하고 있습니다. 대표전화로 문의해 주세요.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>우정인재개발원</strong>
+        <p>충청남도 천안시 동남구 유량로 112 | 대표전화: 041-560-0114</p>
+        <p class="copyright">© 2026 Korea Post Human Resources Development Institute. All rights reserved.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.koreapost.go.kr" target="_blank" rel="noopener noreferrer">우정사업본부</a>
+        <a href="https://www.msit.go.kr" target="_blank" rel="noopener noreferrer">과학기술정보통신부</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 공지사항 상세 모달 -->
+  <div class="modal-backdrop" id="notice-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="modal-close" aria-label="닫기">×</button>
+      <span class="modal-date" id="modal-date"></span>
+      <h3 id="modal-title"></h3>
+      <p id="modal-body"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
